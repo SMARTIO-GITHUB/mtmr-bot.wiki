@@ -29,7 +29,7 @@ Node.js + TypeScript + Expressだとちょっと学習コストが高すぎる�
 Web業界の動向的にNode, TypeScriptはかなりアツイのでやる気があるならこの機会を利用してキャッチアップするのもいいかもしれない。
 要検討
 - [Python](https://qiita.com/sukesuke/items/1ac92251def87357fdf6)
-- [Node.js]
+- [Node.js](https://knowledge.sakura.ad.jp/6058/)
 
 ### CI
 この辺はどれも使ったことないのでよくわからないけど、最近の資料を見ているとCircleCIが多い気がする。
@@ -53,7 +53,7 @@ Web業界の動向的にNode, TypeScriptはかなりアツイのでやる気が�
     - Django(Webフレームワーク)
 - JVM(Java, Kotlin, Scala)
     - Thread(非同期処理)
-    - Spring Boot
+    - SpringBoot
 
 ### その他
 - docker
