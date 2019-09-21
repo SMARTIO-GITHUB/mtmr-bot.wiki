@@ -20,3 +20,42 @@
 
 ちなみに、「◯◯なbotが作りたい！」ってアイディアを書くだけでもOKです（作る義務は存在しない）
 そんなときはMarkdownの文法なんて気にせずなぐり書きで十分なので適当に書いてよし
+
+## アーキテクチャ検討
+### Bot本体
+各種APIを叩きに行ってSlackに投稿するやつ
+個人的にはPythonだと簡単すぎて面白みがないから勉強がてらNodeにしたい気持ちがあるが、
+Node.js + TypeScript + Expressだとちょっと学習コストが高すぎる気がする。
+Web業界の動向的にNode, TypeScriptはかなりアツイのでやる気があるならこの機会を利用してキャッチアップするのもいいかもしれない。
+要検討
+- [Python](https://qiita.com/sukesuke/items/1ac92251def87357fdf6)
+- [Node.js]
+
+### CI
+この辺はどれも使ったことないのでよくわからないけど、最近の資料を見ているとCircleCIが多い気がする。
+とりあえず使ってみて、各CIツールの比較できるレベルになったらGithub Actionsを検討するのがいいかも
+- CircleCI
+- Github Actions
+- Jenkins
+
+### APIサーバ
+各人が好きな言語使っていいけど、かっちり書くのであれば各言語の非同期処理と並列処理の実装方法をキャッチアップする必要あり
+最初から非同期処理書くのはしんどいので、徐々に拡張していく形がいいと思う
+マシンスペックの問題で大量のテーブル結合を行ったりElasticsearchみたいなメモリ食うミドルウェアは別途APIサーバ用意する必要あり
+- Go
+    - ゴルーチン
+- JavaScript/TypeScript
+    - async/await(非同期処理)
+    - Express(Webフレームワーク)
+- Python
+    - async/await(非同期処理)
+    - Flask(Webフレームワーク)
+    - Django(Webフレームワーク)
+- JVM(Java, Kotlin, Scala)
+    - Thread(非同期処理)
+    - Spring Boot
+
+### その他
+- docker
+- kubernetes(個人的に使ってみたい)
+
